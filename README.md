@@ -1,5 +1,3 @@
-This project replicates portions of the analysis from The Race between Education and Technology using U.S. Census microdata in R. The project focuses on historical patterns in education, occupation, and demographic outcomes across Census samples from 1970–1990.
-
 
 # Replicating Goldin & Katz (2002) in R
 
