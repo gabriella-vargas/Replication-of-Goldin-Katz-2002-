@@ -1,5 +1,5 @@
 
-# Replicating Goldin & Katz (2002) in R
+# Replication of Goldin & Katz (2002) in R
 
 This project replicates portions of the empirical analysis from *The Race Between Education and Technology* by Claudia Goldin and Lawrence Katz using U.S. Census microdata from IPUMS USA.
 
