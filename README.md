@@ -7,16 +7,6 @@ The analysis was conducted in R and focuses on demographic, educational, and occ
 
 ---
 
-## Project Goals
-
-- Recreate portions of the Goldin & Katz analysis
-- Practice working with large-scale Census microdata
-- Perform data cleaning and transformation in R
-- Estimate regression models using demographic and education variables
-- Produce reproducible research workflows
-
----
-
 ## Data Source
 
 Data were obtained from IPUMS USA:
@@ -29,6 +19,3 @@ Download instructions are available in:
 ```text
 data/data_download_instructions.md
 ```
-
----
-**Contributors:** Gabriella Vargas, 
